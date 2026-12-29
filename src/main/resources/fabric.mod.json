@@ -1,0 +1,47 @@
+{
+	"schemaVersion": 1,
+	"id": "webgpumod",
+	"version": "${version}",
+	"name": "WebGPU Mod",
+	"description": "Adds a WebGPU rendering backend (powered by wgpu-native) and a WebGPU option to preferredGraphicsApi for Minecraft 26.4.",
+	"authors": [
+		"WebGPUMod"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/webgpumod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "mod.webgpu.WebGPUMod",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "mod.webgpu.client.WebGPUModClient",
+				"adapter": "kotlin"
+			}
+		],
+		"fabric-datagen": [
+			{
+				"value": "mod.webgpu.client.WebGPUModDataGenerator",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"webgpumod.mixins.json",
+		{
+			"config": "webgpumod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

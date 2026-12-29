@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "mod.webgpu.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"PreferredGraphicsApiMixin",
+		"GuiSetScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
